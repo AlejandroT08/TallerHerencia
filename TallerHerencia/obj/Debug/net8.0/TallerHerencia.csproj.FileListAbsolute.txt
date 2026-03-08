@@ -1,0 +1,14 @@
+D:\TallerHerencia\TallerHerencia\bin\Debug\net8.0\TallerHerencia.exe
+D:\TallerHerencia\TallerHerencia\bin\Debug\net8.0\TallerHerencia.deps.json
+D:\TallerHerencia\TallerHerencia\bin\Debug\net8.0\TallerHerencia.runtimeconfig.json
+D:\TallerHerencia\TallerHerencia\bin\Debug\net8.0\TallerHerencia.dll
+D:\TallerHerencia\TallerHerencia\bin\Debug\net8.0\TallerHerencia.pdb
+D:\TallerHerencia\TallerHerencia\obj\Debug\net8.0\TallerHerencia.GeneratedMSBuildEditorConfig.editorconfig
+D:\TallerHerencia\TallerHerencia\obj\Debug\net8.0\TallerHerencia.AssemblyInfoInputs.cache
+D:\TallerHerencia\TallerHerencia\obj\Debug\net8.0\TallerHerencia.AssemblyInfo.cs
+D:\TallerHerencia\TallerHerencia\obj\Debug\net8.0\TallerHerencia.csproj.CoreCompileInputs.cache
+D:\TallerHerencia\TallerHerencia\obj\Debug\net8.0\TallerHerencia.dll
+D:\TallerHerencia\TallerHerencia\obj\Debug\net8.0\refint\TallerHerencia.dll
+D:\TallerHerencia\TallerHerencia\obj\Debug\net8.0\TallerHerencia.pdb
+D:\TallerHerencia\TallerHerencia\obj\Debug\net8.0\TallerHerencia.genruntimeconfig.cache
+D:\TallerHerencia\TallerHerencia\obj\Debug\net8.0\ref\TallerHerencia.dll
